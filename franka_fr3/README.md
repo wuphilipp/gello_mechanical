@@ -72,7 +72,7 @@ The Franka GELLO system supports two base configurations:
 
    > **Cable lengths:** Cable lengths between joints vary along the arm. For the connections between joints 2-3, 5-6, 6-7, 7-8, and to the OpenRB-150, the default cables of 180mm length which come with the motors can be used. For the connections between joints 1-2, 3-4, and 4-5, cables of 360mm length are recommended and need to purchased separately.
 
-   > **Spring guards:** The spring guards cover the springs. The drawing highlights the adhesive areas for the J2 and J4 spring guards of the FR3 GELLO. Please apply adhesive to the marked areas and attach the guards according to the instructions in the instruction. A total of eight spring guards must be installed per robot.
+   > **Spring guards:** The spring guards cover the springs. The drawing highlights the adhesive areas for the J2 and J4 spring guards of the FR3 GELLO. Please apply adhesive to the marked areas and attach the guards according to the notes in the drawing. A total of eight spring guards must be installed per robot.
    ![Spring Guards Glue Side](images/GELLO_FR3_Spring_Guards_Glue_Side.png)
 
 2. Insert the arm assembly into the `00_TABLE_BASE_MOUNT_SINGLE.STL` and secure it with screws.
@@ -117,7 +117,7 @@ The Franka GELLO system supports two base configurations:
 
    > **Cable lengths:** Cable lengths between joints vary along the arm. For the connections between joints 2-3, 5-6, 6-7, 7-8, and to the OpenRB-150, the default cables of 180mm length which come with the motors can be used. For the connections between joints 1-2, 3-4, and 4-5, cables of 360mm length are recommended and need to purchased separately.
 
-   > **Spring guards:** The spring guards cover the springs. The drawing highlights the adhesive areas for the J2 and J4 spring guards of the FR3 GELLO. Please apply adhesive to the marked areas and attach the guards according to the instructions in the instruction. A total of eight spring guards must be installed per robot.
+   > **Spring guards:** The spring guards cover the springs. The drawing highlights the adhesive areas for the J2 and J4 spring guards of the FR3 GELLO. Please apply adhesive to the marked areas and attach the guards according to the notes in the drawing. A total of eight spring guards must be installed per robot.
    ![Spring Guards Glue Side](images/GELLO_FR3_Spring_Guards_Glue_Side.png)
    
 2. Insert the two arm assemblies into the `00_TABLE_BASE_MOUNT_DUO.STL` and secure them with screws.
