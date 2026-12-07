@@ -55,6 +55,11 @@ The Franka GELLO system supports two base configurations:
 - 1x `20_TRIGGER_BODY.STL`
 - 1x `21_TRIGGER_FINGER.STL`
 - 1x `23_TRIGGER_STORAGE_45.STL`
+- 2x `29_SPRING_GUARD_J2_1.STL`
+- 1x `30_SPRING_GUARD_J2_2L.STL`
+- 1x `31_SPRING_GUARD_J2_2R.STL`
+- 2x `32_SPRING_GUARD_J4_1.STL`
+- 2x `33_SPRING_GUARD_J4_2.STL`
 
 **Assembly steps:**
 1. Build up the arm stack on the base (segments `01` through `09`), following the joint order from base to tip shown in the picture above.
@@ -66,6 +71,9 @@ The Franka GELLO system supports two base configurations:
    > **Thread preparation:** Several attachment points in the 3D-printed parts require threads that are not self-tapping. You must **cut the threads by hand** (e.g., with an M2 or M3 tap, depending on the joint) before inserting screws. Do not force screws into unthreaded holes — this will crack the print.
 
    > **Cable lengths:** Cable lengths between joints vary along the arm. For the connections between joints 2-3, 5-6, 6-7, 7-8, and to the OpenRB-150, the default cables of 180mm length which come with the motors can be used. For the connections between joints 1-2, 3-4, and 4-5, cables of 360mm length are recommended and need to purchased separately.
+
+   > **Spring guards:** The spring guards cover the springs. The drawing highlights the adhesive areas for the J2 and J4 spring guards of the FR3 GELLO. Please apply adhesive to the marked areas and attach the guards according to the instructions in the instruction. A total of eight spring guards must be installed per robot.
+   ![Spring Guards Glue Side](images/GELLO_FR3_Spring_Guards_Glue_Side.png)
 
 2. Insert the arm assembly into the `00_TABLE_BASE_MOUNT_SINGLE.STL` and secure it with screws.
 3. Attach `23_TRIGGER_STORAGE_45.STL` to a convenient location on the table base, e.g. a front corner. The 45° angle keeps the trigger accessible and the arm resting securely on the mount when not in use.
@@ -92,6 +100,11 @@ The Franka GELLO system supports two base configurations:
 - 2x `20_TRIGGER_BODY.STL`
 - 2x `21_TRIGGER_FINGER.STL`
 - 2x `22_TRIGGER_STORAGE.STL`
+- 4x `29_SPRING_GUARD_J2_1.STL`
+- 2x `30_SPRING_GUARD_J2_2L.STL`
+- 2x `31_SPRING_GUARD_J2_2R.STL`
+- 4x `32_SPRING_GUARD_J4_1.STL`
+- 4x `33_SPRING_GUARD_J4_2.STL`
 
 **Assembly steps:**
 1. Build up each arm stack on its respective side of the Duo base, following the same joint order as the single arm. Make sure to assemble both arms identical and interchangeable.
@@ -103,6 +116,9 @@ The Franka GELLO system supports two base configurations:
    > **Thread preparation:** Several attachment points in the 3D-printed parts require threads that are not self-tapping. You must **cut the threads by hand** (e.g., with an M2 or M3 tap, depending on the joint) before inserting screws. Do not force screws into unthreaded holes — this will crack the print.
 
    > **Cable lengths:** Cable lengths between joints vary along the arm. For the connections between joints 2-3, 5-6, 6-7, 7-8, and to the OpenRB-150, the default cables of 180mm length which come with the motors can be used. For the connections between joints 1-2, 3-4, and 4-5, cables of 360mm length are recommended and need to purchased separately.
+
+   > **Spring guards:** The spring guards cover the springs. The drawing highlights the adhesive areas for the J2 and J4 spring guards of the FR3 GELLO. Please apply adhesive to the marked areas and attach the guards according to the instructions in the instruction. A total of eight spring guards must be installed per robot.
+   ![Spring Guards Glue Side](images/GELLO_FR3_Spring_Guards_Glue_Side.png)
    
 2. Insert the two arm assemblies into the `00_TABLE_BASE_MOUNT_DUO.STL` and secure them with screws.
 3. Mount two `22_TRIGGER_STORAGE.STL` at the front of the table base such that both arms can rest safely when not in use.
